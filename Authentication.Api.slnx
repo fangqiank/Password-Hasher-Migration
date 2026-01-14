@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Authentication.Api.Tests/Authentication.Api.Tests.csproj" Id="ee67c08e-a8e2-40d0-9571-e090fbe8030d" />
+  <Project Path="Authentication.Api/Authentication.Api.csproj" />
+  <Project Path="PasswordHasherMigration/PasswordHasherMigration.csproj" Id="11d0a66b-3ae7-4cc0-b618-d67b1a461b1c" />
+</Solution>
